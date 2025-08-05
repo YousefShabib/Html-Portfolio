@@ -1,0 +1,62 @@
+@use "../utils/variables" as variables;
+@use "../utils/mixins" as mixin;
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: variables.$bg-dark;
+    color: white;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    &__logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    &__nav {
+        ul {
+            display: flex;
+            list-style: none;
+        }
+
+        li {
+            margin-left: 40px;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        a:hover {
+            color: variables.$secondary-color;
+            transform: scale(1.05);
+        }
+    }
+
+    @include mixin.respond("mobile") {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+
+        &__logo {
+            margin-bottom: 20px;
+        }
+
+        &__nav ul {
+            flex-direction: column;
+        }
+
+        &__nav li {
+            margin: 10px;
+        }
+    }
+}

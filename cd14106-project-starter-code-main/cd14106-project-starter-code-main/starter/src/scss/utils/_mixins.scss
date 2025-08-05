@@ -1,0 +1,38 @@
+@use "sass:color";
+@use "../utils/variables" as variables;
+
+@mixin respond($breakpoint) {
+    @if $breakpoint =="mobile" {
+        @media (max-width: variables.$breakpoint-mobile) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint =="tablet" {
+        @media (max-width: variables.$breakpoint-tablet) {
+            @content;
+        }
+    }
+}
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin button-style($bg-color) {
+    background-color: $bg-color;
+    color: #fff;
+    padding: calc(10px + 0.5vw) calc(30px + 1vw);
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+
+    &:hover {
+        background-color: color.adjust($bg-color, $lightness: -20%);
+        transform: scale(1.1);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+    }
+}

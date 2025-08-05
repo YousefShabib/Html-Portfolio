@@ -1,0 +1,25 @@
+@use "../utils/variables" as variable;
+@use "../utils/mixins" as mixin;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: variable.$font-main;
+    color: variable.$text-color;
+    background-color: variable.$bg-light;
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
