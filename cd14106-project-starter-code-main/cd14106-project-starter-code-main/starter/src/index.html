@@ -23,6 +23,7 @@
     <nav class="header__nav">
       <ul class="header__nav-list">
         <li class="header__nav-item"><a href="#home" class="header__nav-link">Home</a></li>
+        <li class="header__nav-item"><a href="#about" class="header__nav-link">About</a></li>
         <li class="header__nav-item"><a href="#projects" class="header__nav-link">Projects</a></li>
         <li class="header__nav-item"><a href="#contact" class="header__nav-link">Contact</a></li>
         <li class="header__nav-item"><a href="#location" class="header__nav-link">Location</a></li>
@@ -46,6 +47,7 @@
     <div class="header__mobile-menu">
       <ul class="header__mobile-list">
         <li><a href="#home" class="header__mobile-link">Home</a></li>
+        <li><a href="#about" class="header__mobile-link">About</a></li>
         <li><a href="#projects" class="header__mobile-link">Projects</a></li>
         <li><a href="#contact" class="header__mobile-link">Contact</a></li>
         <li><a href="#location" class="header__mobile-link">Location</a></li>
@@ -60,7 +62,7 @@
     </div>
   </header>
 
-  <!--  Main Content -->
+  <!-- Main Content -->
   <main class="main">
     <!-- Home -->
     <section class="home" id="home">
@@ -71,7 +73,7 @@
           <h1 class="home__title">Welcome to my portfolio</h1>
           <h2 class="home__subtitle">I'm Yousef Shabib <span class="home__typed">| Web Developer</span></h2>
           <p class="home__description">Discover who I am and what I create.</p>
-          <a href="#projects" class="home__btn home__btn--primary">Discover My Work</a>
+          <a href="#about" class="home__btn home__btn--primary">Discover Me</a>
         </div>
 
         <div class="home__image-container">
@@ -80,60 +82,74 @@
       </div>
     </section>
 
+    <!-- About Me -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <!-- Intro -->
+        <div class="about__intro">
+          <h2 class="about__title">About Me</h2>
+          <p class="about__text">
+            I'm Yousef Shabib, a passionate Software Engineering student who enjoys building
+            user-centric web applications and exploring new technologies.
+          </p>
+          <p class="about__text">
+            I strive to create digital experiences that are functional, elegant, and intuitive.
+          </p>
+          <p class="about__text">
+            Always eager to learn and contribute in collaborative and fast-paced environments.
+          </p>
+        </div>
+
+        <!-- Education & Experience -->
+        <div class="about__edu-exp">
+          <div class="about__block">
+            <h3 class="about__subtitle">Education</h3>
+            <div class="about__item">
+              <img src="../src/img/Najah.png" alt="University Logo" class="about__icon">
+              <div>
+                <strong>An-Najah National University</strong><br>
+                Bachelor's degree, Computer Science (Software Engineering) <br>
+                Sep 2022 - Expected Sep 2026
+              </div>
+            </div>
+            <div class="about__item">
+              <img src="../src/img/Burqa.png" alt="School Logo" class="about__icon">
+              <div>
+                <strong>Burqa Secondary School</strong><br>
+                Tawjihi Certificate, Science Track<br>
+                Aug 2021 - Aug 2022
+              </div>
+            </div>
+          </div>
+
+          <div class="about__block">
+            <h3 class="about__subtitle">Experience</h3>
+            <div class="about__item">
+              <img src="../src/img/Asal.png" alt="Asal Icon" class="about__icon">
+              <div>
+                <strong>Asal Technologies</strong><br>
+                Frontend Developer Intern<br>
+                Jul 2025 - Sep 2025
+              </div>
+            </div>
+            <div class="about__item">
+              <img src="../src/img/Muhjah.png" alt="Muhja Icon" class="about__icon">
+              <div>
+                <strong>Frontend Developer</strong><br>
+                Student Company, An-Najah National University 2025<br>
+                Frontend web development and UX/UI for web and mobile platforms<br>
+                Dec 2024 - Present
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Projects -->
     <section class="projects" id="projects">
       <h2 class="projects__title">Projects</h2>
       <div class="projects__flex">
-        <!-- Project Cards -->
-        <div class="projects__card">
-          <img src="../src/img/web2.png" alt="Online Clinical Booking System" class="projects__card-image">
-          <h3 class="projects__card-title">Online Clinical Booking System</h3>
-          <p class="projects__card-description">
-            Full-stack web app for online appointment booking using <strong>React</strong> and <strong>Laravel</strong>.
-            Includes Supabase for backend and Figma for UI/UX.
-          </p>
-          <a href="https://login-yousef-complete-ww5a.vercel.app/" class="projects__card-button" target="_blank">
-            Visit Website ↗
-          </a>
-        </div>
-
-        <div class="projects__card">
-          <img src="../src/img/Realestate.png" alt="Real Estate Management System" class="projects__card-image">
-          <h3 class="projects__card-title">Real Estate Management System</h3>
-          <p class="projects__card-description">
-            JavaFX desktop app with property filters, authentication, and design patterns like DAO, Singleton, Factory &
-            Hibernate. MySQL DB, GitHub version control, and UI designed in Figma.
-          </p>
-          <a href="https://github.com/YousefShabib/Real-Estate-Management-System" class="projects__card-button"
-            target="_blank">
-            Visit Website ↗
-          </a>
-        </div>
-
-        <div class="projects__card">
-          <img src="../src/img/water.png" alt="Water Tracker App" class="projects__card-image">
-          <h3 class="projects__card-title">Water Tracker App</h3>
-          <p class="projects__card-description">
-            UX/UI prototype for tracking water pollution in Palestine. Includes data visualization, educational tools,
-            and water recycling suggestions.
-          </p>
-          <a href="https://www.behance.net/gallery/211660325/water-tracker-project" class="projects__card-button"
-            target="_blank">
-            Visit Website ↗
-          </a>
-        </div>
-
-        <div class="projects__card">
-          <img src="../src/img/Aman.png" alt="AmanPay" class="projects__card-image">
-          <h3 class="projects__card-title">AmanPay</h3>
-          <p class="projects__card-description">
-            Innovative e-wallet for shared expenses and seamless split payments. Cross-platform compatible, includes
-            technical SRS docs and smart design.
-          </p>
-          <a href="https://github.com/YousefShabib/Aman-Pay-SRS" class="projects__card-button" target="_blank">
-            Visit Website ↗
-          </a>
-        </div>
       </div>
     </section>
 
@@ -180,6 +196,7 @@
         <h4 class="footer__title">Quick Links</h4>
         <ul class="footer__list">
           <li class="footer__item"><a href="#home" class="footer__link">Home</a></li>
+          <li class="footer__item"><a href="#about" class="footer__link">About</a></li>
           <li class="footer__item"><a href="#projects" class="footer__link">Projects</a></li>
           <li class="footer__item"><a href="#contact" class="footer__link">Contact</a></li>
           <li class="footer__item"><a href="#location" class="footer__link">Location</a></li>
@@ -202,5 +219,8 @@
       <p>&copy; 2025 Yousef Shabib. All rights reserved.</p>
     </div>
   </footer>
+
+  <!-- JS -->
+  <script src="Js/script.js"></script>
 </body>
 </html>

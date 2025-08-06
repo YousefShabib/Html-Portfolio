@@ -1,0 +1,34 @@
+{
+    "aboutMe": {
+      "name": "Yousef Shabib",
+      "bio": "Software Engineering Student & Web Developer passionate about UX/UI and full-stack development.",
+      "image": "img/Shabib.png"
+    },
+    "projects": [
+      {
+        "title": "Online Clinical Booking System",
+        "description": "Full-stack web app using React and Laravel with Supabase backend.",
+        "image": "img/web2.png",
+        "link": "https://login-yousef-complete-ww5a.vercel.app/"
+      },
+      {
+        "title": "Real Estate Management System",
+        "description": "JavaFX desktop app with design patterns and MySQL.",
+        "image": "img/Realestate.png",
+        "link": "https://github.com/YousefShabib/Real-Estate-Management-System"
+      },
+      {
+        "title": "Water Tracker App",
+        "description": "UX/UI prototype to track water pollution in Palestine.",
+        "image": "img/water.png",
+        "link": "https://www.behance.net/gallery/211660325/water-tracker-project"
+      },
+      {
+        "title": "AmanPay",
+        "description": "Innovative e-wallet for shared expenses and payments.",
+        "image": "img/Aman.png",
+        "link": "https://github.com/YousefShabib/Aman-Pay-SRS"
+      }
+    ]
+  }
+  
