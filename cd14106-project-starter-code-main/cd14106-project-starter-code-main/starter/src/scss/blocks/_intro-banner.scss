@@ -1,0 +1,92 @@
+@use "../utils/variables" as variables;
+@use "../utils/mixins" as mixin;
+
+.main {
+    display: flex;
+    flex-direction: column;
+    scroll-snap-type: y mandatory;
+}
+
+.intro-banner {
+    scroll-snap-align: start;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: rgba(236, 226, 193, 0.379);
+
+    &__image {
+        width: max(200px, 20vw);
+        height: max(200px, 20vw);
+        background-color: variables.$secondary-color;
+        border-radius: 50%;
+        margin-right: 50px;
+    }
+
+    &__content {
+        max-width: 40%;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    &__heading {
+        font-size: calc(1.5rem + 1vw);
+        margin-bottom: 15px;
+        text-align: center;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    &__description {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 35px;
+        justify-content: center;
+
+        .btn-primary {
+            @include mixin.button-style(variables.$button-primary);
+        }
+
+        .btn-secondary {
+            @include mixin.button-style(variables.$button-secondary);
+            color: #000;
+        }
+    }
+
+    @include mixin.respond("mobile") {
+        flex-direction: column;
+        align-items: center;
+
+        &__image {
+            margin-right: 0;
+            margin-bottom: 25px;
+        }
+
+        &__content {
+            max-width: 100%;
+            text-align: center;
+        }
+    }
+
+    @include mixin.respond("tablet") {
+        &__buttons {
+            flex-direction: column;
+        }
+    }
+}

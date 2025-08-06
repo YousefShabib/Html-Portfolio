@@ -1,0 +1,9 @@
+@use "../utils/variables" as variables;
+@use "../utils/mixins" as mixin;
+
+.footer {
+    background-color: variables.$bg-dark;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

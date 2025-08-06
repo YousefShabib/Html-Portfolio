@@ -1,0 +1,74 @@
+@use "../utils/variables" as variables;
+@use "../utils/mixins" as mixins;
+
+.projects {
+    text-align: center;
+    padding: 50px;
+    scroll-snap-align: start;
+    min-height: 100vh;
+
+    &__title {
+        margin-bottom: 25px;
+    }
+
+    &__flex {
+        display: flex;
+        justify-content: space-around;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    &__card {
+        width: 300px;
+        height: 370px;
+        background-color: variables.$secondary-color;
+        display: flex;
+        align-items: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+        flex-direction: column;
+        overflow: hidden;
+
+        &:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        &-image {
+            width: 100%;
+            height: 50%;
+            object-fit: cover;
+        }
+
+        &-title {
+            width: 100%;
+            height: 10%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: bold;
+            background-color: variables.$secondary-color;
+        }
+
+        &-description {
+            color: #fff;
+            text-align: center;
+            padding: 5px;
+            text-align: start;
+            margin-top: 10px;
+        }
+    }
+
+    .btn-view-more {
+        @include mixins.button-style(variables.$button-primary);
+        margin-top: 25px;
+    }
+
+    @include mixins.respond("mobile") {
+        &__flex {
+            flex-direction: column;
+            justify-self: center;
+        }
+    }
+}
