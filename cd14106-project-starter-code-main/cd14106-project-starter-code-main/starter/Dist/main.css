@@ -270,7 +270,6 @@ body {
   height: auto;
 }
 
-/* Animation */
 @keyframes fadeInUp {
   from {
     transform: translateY(30px);
@@ -480,7 +479,6 @@ body {
   transform: scale(1.05);
 }
 
-/* Responsive Projects */
 @media (max-width: 768px) {
   .projects__flex {
     flex-direction: column;
@@ -662,7 +660,6 @@ body {
   max-width: 300px;
 }
 
-/* Footer Links */
 .footer__title {
   font-size: 1.1rem;
   margin-bottom: 10px;
@@ -690,7 +687,6 @@ body {
   color: #38bdf8;
 }
 
-/* Social */
 .footer__icons {
   display: flex;
   gap: 15px;
@@ -707,7 +703,6 @@ body {
   color: #60a5fa;
 }
 
-/* Footer Bottom */
 .footer__bottom {
   text-align: center;
   margin-top: 40px;
@@ -717,7 +712,6 @@ body {
   padding-top: 20px;
 }
 
-/* Responsive Footer */
 @media (max-width: 768px) {
   .footer__container {
     flex-direction: column;
